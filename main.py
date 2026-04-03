@@ -7,7 +7,7 @@ def funcVandergriff():
 
 
 def funcGarcia():
-    number = int("Want to hear a joke? Enter 1 for yes and 2 for no: ")
+    number = int(input("Want to hear a joke? Enter 1 for yes and 2 for no: "))
 
     if number == 1:
         print("Joke failed to load")
@@ -20,7 +20,8 @@ def funcGarcia():
     
 
 def fightClub():
-    print("Lets talk about how cute cows are instead")
+    print("Guys, we're not supposed to talk about this. ")
+    print("Lets talk about how cute cow instead")
     print(r"""
 
             ^__^
