@@ -1,6 +1,6 @@
 # Main.py 
 # Originally created by Brandon Vandergriff
-# Ruined by: 
+# Ruined by: Wesley Ni
 
 def funcVandergriff():
 
@@ -18,10 +18,32 @@ def funcVandergriff():
                           ,"         /
                     """)
 
+def funcNi():
+  print(r"""
+ _____
+< Cow >
+ -----
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
+  """)
 
 def fightClub(): 
-    print("Guys, we're not supposed to talk about this. ")
+    print(r""" 
+ ______________________
+< I like your mustache >
+ ----------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
+
+""")
 
 if __name__ == "__main__":
     funcVandergriff()
+    funcNi()
     fightClub()
