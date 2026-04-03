@@ -18,8 +18,6 @@ def funcGarcia():
     else:
         print("You don't deserve to hear a joke if you can't even type 1 or 2")
     
-def fightClub(): 
-    print("Guys, we're not supposed to talk about this. ")
 
 def fightClub():
     print("Lets talk about how cute cows are instead")
