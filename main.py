@@ -22,7 +22,7 @@ def funcVandergriff():
 def fightClub(): 
     print("Check out this awesome snail: ")
     print("@_`-`")
-    print("God he's so cool.")
+    print("He's not cool at all!!!")
 
 def funcGentry():
     print("Check out this awesome fish: ")
