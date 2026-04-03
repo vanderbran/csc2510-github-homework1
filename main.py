@@ -1,6 +1,6 @@
 # Main.py 
 # Originally created by Brandon Vandergriff
-# Ruined by: 
+# Ruined by: Fenil Patel
 
 def funcVandergriff():
 
@@ -19,9 +19,16 @@ def funcVandergriff():
                     """)
 
 
+def funcPatel():
+    print("Tigers are awesome.")
+
+
 def fightClub(): 
-    print("Guys, we're not supposed to talk about this. ")
+    print("Guys, we're not supposed to talk about this.")
+    print("Fenil joined the fight club.")
+
 
 if __name__ == "__main__":
     funcVandergriff()
+    funcPatel()
     fightClub()
