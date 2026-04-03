@@ -1,6 +1,6 @@
 # Main.py 
 # Originally created by Brandon Vandergriff
-# Ruined by: 
+# Ruined by: Ethan Gentry
 
 def funcVandergriff():
 
@@ -20,8 +20,16 @@ def funcVandergriff():
 
 
 def fightClub(): 
-    print("Guys, we're not supposed to talk about this. ")
+    print("Check out this awesome snail: ")
+    print("@_`-`")
+    print("God he's so cool.")
+
+def funcGentry():
+    print("Check out this awesome fish: ")
+    print("><(((*>")
+    print("Isn't he awesome?")
 
 if __name__ == "__main__":
     funcVandergriff()
     fightClub()
+    funcGentry()
