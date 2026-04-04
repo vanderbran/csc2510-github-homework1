@@ -1,6 +1,26 @@
-# Main.py 
+# Main.py
 # Originally created by Brandon Vandergriff
-# Ruined by: 
+# Ruined by: Cristian Rocha
+
+import random
+
+
+def funcRocha():
+    quotes = [
+        "If strength is your virtue, then what are you without it?",
+        "You seek answers, but have you yet questioned the question?",
+        "If knowledge is power, why do the wise feel so powerless?",
+        "You ask me for guidance, but can a man be guided who does not know he is lost?",
+        "If certainty is your comfort, what will you do when doubt arrives?",
+        "The unexamined life is not worth living — so why do you avoid the mirror?",
+        "If love is your anchor, what happens when the sea dries up?",
+        "You think you know, but do you know that you know nothing?",
+        "If time is your enemy, why do you waste it asking a program for wisdom?",
+        "True wisdom begins when you realize this 8-Ball knows more than you.",
+    ]
+    print("The Socratic 8-Ball has spoken:")
+    print(f'  "{random.choice(quotes)}"')
+
 
 def funcVandergriff():
 
@@ -10,8 +30,8 @@ def funcVandergriff():
 
                                        ._ o o
                                        \_`-)|_
-                                    ,""       \ 
-                                  ,"     |   ಠ ಠ. 
+                                    ,""       \
+                                  ,"     |   ಠ ಠ.
                                 ,"      ,-\__    `.
                               ,"       /     `--._;)
                             ,"        /
@@ -19,9 +39,12 @@ def funcVandergriff():
                     """)
 
 
-def fightClub(): 
-    print("Guys, we're not supposed to talk about this. ")
+def fightClub():
+    print("Guys, we're not supposed to talk about this.")
+    print("But Socrates would ask: if silence is the rule, why did you show up?")
+
 
 if __name__ == "__main__":
     funcVandergriff()
+    funcRocha()
     fightClub()
