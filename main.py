@@ -4,6 +4,9 @@
 # Ruined by: Fenil Patel
 # Ruined by: Ethan Gentry
 # Ruined by: Cristian Rocha
+# Ruined by: Ivette Garcia
+# Ruined by: Brandon Soto
+# Ruined by: Vincent Pestilli
 
 import random
 
@@ -24,7 +27,8 @@ def funcRocha():
     print("The Socratic 8-Ball has spoken:")
     print(f'  "{random.choice(quotes)}"')
 
-# Ruined by: Ivette Garcia
+
+import random
 
 def funcVandergriff():
     print("")
@@ -80,13 +84,15 @@ def funcPestilli():
       jokesNum -= 1
 
 
-def fightClub(): 
-    print("\n\nGuys, we're not supposed to talk about this. ")
-    numFights = int(input("Give me a number: "))
-    while (numFights > 0):
-      print("Fight!")
-      numFights -= 1
 
+def funcSoto():
+    names = ["Ironclad", "Silent", "Regeant", "Necrobinder", "Defect"]
+    number = random.randint(1, 5)
+
+    print(f"Choose This Character: {names[number -1]}")
+
+def fightClub():
+    print("Guys choose this character to play during fight club, we're going to play some STS 2.")
 
 if __name__ == "__main__":
     funcVandergriff()
@@ -96,5 +102,5 @@ if __name__ == "__main__":
     fightClub()
     funcGentry()
     funcGarcia()
+    funcSoto()
 
-# Ruined by: Vincent Pestilli
