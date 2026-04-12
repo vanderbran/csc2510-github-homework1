@@ -1,5 +1,6 @@
 # Main.py
 # Originally created by Brandon Vandergriff
+# Ruined by: Wesley Ni
 # Ruined by: Fenil Patel
 # Ruined by: Ethan Gentry
 # Ruined by: Cristian Rocha
@@ -40,6 +41,17 @@ def funcVandergriff():
                           ,"         /
                     """)
 
+def funcNi():
+  print(r"""
+ _____
+< Cow >
+ -----
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
+  """)
 
 
 def funcPatel():
@@ -47,8 +59,20 @@ def funcPatel():
 
 
 def fightClub(): 
-    print("Guys, we're not supposed to talk about this.")
-    print("Fenil joined the fight club.")
+
+    print(r""" 
+ ______________________
+< I like your mustache >
+ ----------------------
+        \   ^__^
+         \  (oo)\_______
+            (__)\       )\/\
+                ||----w |
+                ||     ||
+
+""")
+
+
 
 def funcGentry():
     print("Check out this awesome fish: ")
