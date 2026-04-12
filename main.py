@@ -1,5 +1,6 @@
 # Main.py
 # Originally created by Brandon Vandergriff
+# Ruined by: Ethan Gentry
 # Ruined by: Cristian Rocha
 
 import random
@@ -39,12 +40,21 @@ def funcVandergriff():
                     """)
 
 
-def fightClub():
-    print("Guys, we're not supposed to talk about this.")
-    print("But Socrates would ask: if silence is the rule, why did you show up?")
+
+def fightClub(): 
+    print("Check out this awesome snail: ")
+    print("@_`-`")
+    print("He's not cool at all!!!")
+
+def funcGentry():
+    print("Check out this awesome fish: ")
+    print("><(((*>")
+    print("Isn't he awesome?")
 
 
 if __name__ == "__main__":
     funcVandergriff()
     funcRocha()
     fightClub()
+    funcGentry()
+
