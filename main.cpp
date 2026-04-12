@@ -18,6 +18,7 @@ int main() {
   // thank you c++11 for not taking a string
   // and taking a disgusting char const*
   char const* coolestAnimal = funcVandergriff();
+  printf("9 + 10 is ", funcCogan(), " right?");
   printf("%s are the coolest animal. \n\n",  coolestAnimal);
 
   funcFenton();
@@ -27,17 +28,9 @@ int main() {
 
 int fightClub() {
   srand(time(0));
-
-    // not sure what to add so here's ascii of a dog
-    printf("  / \\__\n");
-    printf(" (    @\\___\n");
-    printf(" /         O\n");
-    printf("/   (_____/\n");
-    printf("/_____/   U\n");
-
-
+  printf("Rule 1 of fight club is to NOT talk about fight club");
   // i think there's like 20 of us in the class
-  return rand() % 20; 
+
 }
 
 char const* funcVandergriff() { 
@@ -51,4 +44,9 @@ void funcFenton() {
     printf("Congrats! You get to sleep with a cold pillow tonight.\n");
   else
     printf("I am rapidly approaching your location. Run.\n");
+}
+
+int funcCogan()
+{
+  return 9 + 10;
 }
