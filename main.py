@@ -278,9 +278,11 @@ def funcChandler():
 
 
 
+def funcJones():
+    print("This my function now!")
 
 def fightClub(): 
-    print("Guys, we're supposed to talk about this. ")
+    print("We definitely talk about this fight club.")
 
 def updateProgressBarJohnMiller(percent):
   bar_length = 25  # should be less than 100
@@ -317,6 +319,5 @@ if __name__ == "__main__":
     funcIsmail()
     funcChandler()
     funcJohnHMiller()
-
+    funcJones()
     fightClub()
-
