@@ -9,6 +9,8 @@
 # Ruined by: Vincent Pestilli
 # Ruined by: Jerry Chandler
 # Ruined by: Elliot Stewart
+# Ruined by: teagan tobias
+
 import random
 import turtle
 import time
@@ -282,7 +284,14 @@ def funcJones():
     print("This my function now!")
 
 def fightClub(): 
-    print("We definitely talk about this fight club.")
+    print("rule 1: you do not talk about fight club.")
+    print("rule 2: you DO NOT talk about fight club.")
+    print("rule 3: if some yells stop, goes limp, or taps out, the fight is over.")
+    print("rule 4: only two fighters to a fight.")
+    print("rule 5: one fight at a time.")
+    print("rule 6: no shirts, no shoes.")
+    print("rule 7 : fights will go on as long as they have to.")
+    print("rule 8: if this is your first night at fight club, you have to fight.")
 
 def updateProgressBarJohnMiller(percent):
   bar_length = 25  # should be less than 100
@@ -306,6 +315,8 @@ def funcJohnHMiller():
     updateProgressBarJohnMiller(100.0)
   print("\nScript sucessfully downloaded")
   
+def funcTobias():
+    print("hi im teags and i like sharks. bye")
 
 if __name__ == "__main__":
     funcStewart()
@@ -321,3 +332,6 @@ if __name__ == "__main__":
     funcJohnHMiller()
     funcJones()
     fightClub()
+    funcTobias()
+
+
