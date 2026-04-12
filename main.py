@@ -1,5 +1,6 @@
 # Main.py
 # Originally created by Brandon Vandergriff
+# Ruined by: Fenil Patel
 # Ruined by: Ethan Gentry
 # Ruined by: Cristian Rocha
 
@@ -41,10 +42,13 @@ def funcVandergriff():
 
 
 
+def funcPatel():
+    print("Tigers are awesome.")
+
+
 def fightClub(): 
-    print("Check out this awesome snail: ")
-    print("@_`-`")
-    print("He's not cool at all!!!")
+    print("Guys, we're not supposed to talk about this.")
+    print("Fenil joined the fight club.")
 
 def funcGentry():
     print("Check out this awesome fish: ")
@@ -54,6 +58,7 @@ def funcGentry():
 
 if __name__ == "__main__":
     funcVandergriff()
+    funcPatel()
     funcRocha()
     fightClub()
     funcGentry()
