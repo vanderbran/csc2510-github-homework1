@@ -24,27 +24,35 @@ def funcRocha():
     print("The Socratic 8-Ball has spoken:")
     print(f'  "{random.choice(quotes)}"')
 
+# Ruined by: Ivette Garcia
 
 def funcVandergriff():
+    print("")
 
-    # horse
-    # r means raw string btw
+
+def funcGarcia():
+    number = int(input("Want to hear a joke? Enter 1 for yes and 2 for no: "))
+
+    if number == 1:
+        print("Joke failed to load")
+      
+    elif number == 2:
+        print("You're mean")
+      
+    else:
+        print("You don't deserve to hear a joke if you can't even type 1 or 2")
+    
+
+def fightClub():
+    print("Guys, we're not supposed to talk about this. ")
+    print("Lets talk about how cute cow instead")
     print(r"""
 
-                                       ._ o o
-                                       \_`-)|_
-                                    ,""       \
-                                  ,"     |   ಠ ಠ.
-                                ,"      ,-\__    `.
-                              ,"       /     `--._;)
-                            ,"        /
-                          ,"         /
-                    """)
-
-def fightClub(): 
-    print("THROW THIS MAN INTO THE RUBBER ROOM")
-    print("RELEASE THE RATS")
-    funcWells()
+            ^__^
+            (oo )____
+            (__ )    )\
+                ||--|| *
+          """)
 
 def funcWells():
     for i in range(4):
@@ -68,26 +76,12 @@ def funcPatel():
     print("Tigers are awesome.")
 
 
-def fightClub(): 
-
-    print(r""" 
- ______________________
-< I like your mustache >
- ----------------------
-        \   ^__^
-         \  (oo)\_______
-            (__)\       )\/\
-                ||----w |
-                ||     ||
-
-""")
-
-
-
 def funcGentry():
     print("Check out this awesome fish: ")
     print("><(((*>")
     print("Isn't he awesome?")
+
+
 
 
 if __name__ == "__main__":
@@ -96,4 +90,4 @@ if __name__ == "__main__":
     funcRocha()
     fightClub()
     funcGentry()
-
+    funcGarcia()
