@@ -43,17 +43,6 @@ def funcGarcia():
         print("You don't deserve to hear a joke if you can't even type 1 or 2")
     
 
-def fightClub():
-    print("Guys, we're not supposed to talk about this. ")
-    print("Lets talk about how cute cow instead")
-    print(r"""
-
-            ^__^
-            (oo )____
-            (__ )    )\
-                ||--|| *
-          """)
-
 def funcWells():
     for i in range(4):
         print("Crazy? I was crazy once. They locked me in a room. A rubber room. A rubber room with rats. And rats make me crazy.")
@@ -81,13 +70,31 @@ def funcGentry():
     print("><(((*>")
     print("Isn't he awesome?")
 
+#May require you to pip install pyjokes
+import pyjokes
 
+def funcPestilli():
+    jokesNum = int(input("How many jokes would you like? \n> "))
+    while (jokesNum > 0):
+      print(pyjokes.get_joke())
+      jokesNum -= 1
+
+
+def fightClub(): 
+    print("\n\nGuys, we're not supposed to talk about this. ")
+    numFights = int(input("Give me a number: "))
+    while (numFights > 0):
+      print("Fight!")
+      numFights -= 1
 
 
 if __name__ == "__main__":
     funcVandergriff()
     funcPatel()
     funcRocha()
+    funcPestilli()
     fightClub()
     funcGentry()
     funcGarcia()
+
+# Ruined by: Vincent Pestilli
