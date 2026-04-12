@@ -84,15 +84,23 @@ def funcPestilli():
       jokesNum -= 1
 
 
-
 def funcSoto():
     names = ["Ironclad", "Silent", "Regeant", "Necrobinder", "Defect"]
     number = random.randint(1, 5)
 
     print(f"Choose This Character: {names[number -1]}")
 
-def fightClub():
-    print("Guys choose this character to play during fight club, we're going to play some STS 2.")
+
+def funcIsmail():
+
+    # horse
+    # r means raw string btw
+    print(r"Hey, I am Ismail")
+
+
+def fightClub(): 
+    print("1.First rule of fight club do not talk about club")
+    print("His name is Robert Polson. ")
 
 if __name__ == "__main__":
     funcVandergriff()
@@ -103,4 +111,5 @@ if __name__ == "__main__":
     funcGentry()
     funcGarcia()
     funcSoto()
-
+    funcIsmail()
+    fightClub()
