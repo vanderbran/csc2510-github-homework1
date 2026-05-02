@@ -10,6 +10,7 @@
 # Ruined by: Jerry Chandler
 # Ruined by: Elliot Stewart
 # Ruined by: teagan tobias
+# Ruined by: Brandon Krantz
 
 import random
 import turtle
@@ -318,6 +319,9 @@ def funcJohnHMiller():
 def funcTobias():
     print("hi im teags and i like sharks. bye")
 
+def funcKrantz():
+    print("Can blind people code?")
+
 if __name__ == "__main__":
     funcStewart()
     funcVandergriff()
@@ -333,5 +337,6 @@ if __name__ == "__main__":
     funcJones()
     fightClub()
     funcTobias()
+    funcKrantz()
 
 
